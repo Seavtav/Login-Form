@@ -1,0 +1,83 @@
+body{
+    padding: 20px;
+
+    min-width: 800px;
+    background-color: gray; 
+    border: 15px solid black;
+    border-radius: 24px;
+    display: grid;
+    gap: 20px;
+    font-size: 50px;
+    text-align: center;
+}
+.mainheader{
+    display: grid;
+    gap:20px;
+
+}
+
+
+.header{
+
+    width: screen;
+    height: 80px;
+    background-color: white;
+ 
+ 
+    
+}
+.navbar{
+    width: screen;
+    height: 60px;
+    background-color: aquamarine;
+}
+.div{
+    min-width: 0px;
+    min-height: auto;
+    background-color: gray;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    
+    
+}
+.aside{
+    background-color: white;
+    border-right:20px solid gray;
+}
+.main{ 
+    background-color: white;
+    border-left: 20px solid gray;
+    text-align: center;
+    padding: 30px 50px;
+    display: grid;
+    
+    gap: 30px;
+    
+}
+article{
+    color: white;
+    padding: 50px 5px; 
+    
+   
+    background-color: gray;
+
+
+}
+figure{
+    background-color: white;
+    color: black;
+
+}
+p{
+    margin: 0px 40px;
+    background-color: white;
+    color: black;
+}
+section{
+    background-color:gray;
+}
+.footer{
+    background-color: aquamarine;
+    height: 60px;
+
+}

@@ -1,0 +1,19 @@
+.container{
+    width: 500px;
+    height: 500px;
+    background-color: black;
+   border: 20px solid dodgerblue;
+    position: relative;
+}
+.box{
+    position: absolute;
+    /* top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0; */
+    /* ?inset: top right bottom left; */
+    inset: 0 ;
+   text-align: center;
+    
+    background-color: blue;
+}

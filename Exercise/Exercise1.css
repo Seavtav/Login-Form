@@ -1,0 +1,96 @@
+.menu {
+  font-size: 3rem;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0px 20px 20px 10px rgba(0, 0, 0, 0.38);
+  cursor: pointer;
+  
+}
+li {
+    display: block;
+    /* ? padding: y x */
+  padding: 10px 50px;
+  
+}
+/* .menu:hover :not(li:hover){
+    opacity: 0.3;
+} */
+ /* reduce opacity when we not hover */
+.menu:hover :not(li:hover){
+    opacity: 0.4;
+    
+}
+.parent-box{
+  display: flex;
+  justify-content: center;
+  
+}
+.parent-box:hover{
+  opacity: 0.6;
+}
+.parent-box:active{
+  background-color: rgb(0, 0, 0);
+}
+
+.box-child{
+  display: flex;
+  justify-content: center;
+  width: 500px;
+  height: 400px;
+  background-color: dodgerblue;
+  border: solid 12px pink;
+  border-radius: 13px;
+
+}
+.container{
+  margin-top: 10px;
+    display: flex;
+  justify-content: center;
+  text-decoration: underline solid red;
+  
+}
+
+h1{
+  color: red;
+    font-size: 3rem;
+    text-align: center;
+    margin-top: 230px;
+}
+.img{
+
+   width: 500px;
+   height: 300px;
+   background-size: 100% 100%;
+   border-radius: 7px;
+   box-shadow: 0px 20px 30px 20px rgba(0, 0, 0, 0.55);
+  animation: animate 10s linear infinite;
+}
+@keyframes animate{
+  0%{
+    background-image: url("https://static1.cbrimages.com/wordpress/wp-content/uploads/2025/01/one-piece-log_fish-man-island-saga-still-sanji-cropped.jpeg");
+  }
+  25%{
+    background-image: url("https://www.superherotoystore.com/cdn/shop/articles/12_1600x.jpg?v=1694183458");
+
+  }
+  50%{
+    background-image: url("https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/02/one-piece.jpg");
+  }
+  75%{
+    background-image: url("https://static1.cbrimages.com/wordpress/wp-content/uploads/2021/06/One-Piece-Nami-Climate-Baton-header.png");
+  }
+  100%{
+    background-image: url("https://static1.cbrimages.com/wordpress/wp-content/uploads/2025/02/nico-robin-looks-nevous-in-a-dark-outfit.jpg");
+  }
+}
+.spacing{
+ padding:0px 20%;
+  text-align: center;
+  letter-spacing: 2px;
+  overflow: hidden;
+  
+}
+h4{
+  text-decoration: underline;
+}
